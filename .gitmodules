@@ -1,0 +1,9 @@
+[submodule "aiox-core"]
+	path = aiox-core
+	url = https://github.com/Cloud963/aiox-core
+[submodule "awesome-claude-code-subagents"]
+	path = awesome-claude-code-subagents
+	url = https://github.com/Cloud963/awesome-claude-code-subagents
+[submodule "MiroFish"]
+	path = MiroFish
+	url = https://github.com/Cloud963/MiroFish
